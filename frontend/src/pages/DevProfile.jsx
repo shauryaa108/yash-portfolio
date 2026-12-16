@@ -7,16 +7,18 @@ function DevProfile() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch('/projects/dev.yash.md')
+    fetch('/projects/dev.yash.json')
       .then((response) => {
         if (!response.ok) {
-          throw new Error('Unable to load dev.yash.md');
+          throw new Error('Unable to load dev.yash.json');
         }
 
         return response.text();
       })
       .then((data) => {
-        setFileContent(data);
+        let pretty = data;
+        try { pretty = JSON.stringify(JSON.parse(data), null, 2); } catch { /* show raw */ }
+        setFileContent(pretty);
         setLoading(false);
       })
       .catch((error) => {
@@ -35,7 +37,7 @@ function DevProfile() {
 
         <div className="dev-profile-file">
           <span className="file-dot" />
-          dev.yash.md
+          dev.yash.json
         </div>
 
         <span className="readonly-label">
@@ -53,7 +55,7 @@ function DevProfile() {
             </div>
 
             <span className="window-title">
-              dev.yash.md
+              dev.yash.json
             </span>
 
             <span className="window-status">

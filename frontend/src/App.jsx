@@ -1,12 +1,11 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 
 import Portfolio from './Portfolio';
 import AuthenSight from './pages/AuthenSight';
-import ChatAppy from './pages/ChatAppy';
 import Socialite from './pages/Socialite';
-import MarkupLens from './pages/MarkupLens';
 import CodingProfiles from './pages/CodingProfiles';
 import DevProfile from './pages/DevProfile';
+import ProjectPage from './pages/ProjectPage';
 
 
 function App() {
@@ -25,20 +24,12 @@ function App() {
           element={<AuthenSight />}
         />
 
-        <Route
-          path="/chatappy"
-          element={<ChatAppy />}
-        />
 
         <Route
           path="/socialite"
           element={<Socialite />}
         />
 
-        <Route
-          path="/markuplens"
-          element={<MarkupLens />}
-        />
 
         <Route
           path="/coding-profiles"
@@ -46,8 +37,18 @@ function App() {
         />
 
         <Route
-          path="/dev.yash.md"
+          path="/dev.yash.json"
           element={<DevProfile />}
+        />
+
+        <Route
+          path="/dev.yash.md"
+          element={<Navigate to="/dev.yash.json" replace />}
+        />
+
+        <Route
+          path="/project/:slug"
+          element={<ProjectPage />}
         />
 
       </Routes>

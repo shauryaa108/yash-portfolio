@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700"><rect width="1200" height="700" fill="#e9e0b8"/>
+<g stroke="#151513" stroke-opacity=".06"><path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M0 600H1200M100 0V700M200 0V700M300 0V700M400 0V700M500 0V700M600 0V700M700 0V700M800 0V700M900 0V700M1000 0V700M1100 0V700"/></g>
+<!-- stacked stones -->
+<g fill="#151513">
+<ellipse cx="870" cy="520" rx="210" ry="56"/>
+<ellipse cx="870" cy="428" rx="160" ry="48" opacity=".88"/>
+<ellipse cx="870" cy="344" rx="112" ry="42" opacity=".76"/>
+<ellipse cx="870" cy="274" rx="70" ry="34" opacity=".64"/>
+<ellipse cx="870" cy="216" rx="38" ry="26" opacity=".52"/>
+</g>
+<!-- checksum text on stones -->
+<g font-family="monospace" fill="#e9e0b8" text-anchor="middle">
+<text x="870" y="526" font-size="15">sha256: 9f2c4e...b71a</text>
+<text x="870" y="433" font-size="13">sha256: 41d8a0...c3e9</text>
+<text x="870" y="349" font-size="12">sha256: e07b55...2d10</text>
+</g>
+<!-- request lines -->
+<g font-family="monospace" font-size="22" fill="#151513">
+<text x="70" y="160">PUT    /v1/objects/photo1</text>
+<text x="70" y="210">GET    /v1/objects/photo1</text>
+<text x="70" y="260">HEAD   /v1/objects/photo1</text>
+<text x="70" y="310">DELETE /v1/objects/photo1</text>
+</g>
+<g font-family="monospace" font-size="18" fill="#656257">
+<text x="70" y="380">temp file  →  fsync  →  atomic rename</text>
+<text x="70" y="415">bytes on disk · metadata in Postgres</text>
+</g>
+<text x="70" y="610" font-family="monospace" font-size="84" fill="#151513" letter-spacing="-4">Cairn</text>
+<text x="70" y="650" font-family="monospace" font-size="20" fill="#656257">OBJECT STORAGE IN GO / IN DEVELOPMENT</text>
+</svg>
